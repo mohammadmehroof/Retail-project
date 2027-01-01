@@ -1,0 +1,154 @@
+Order ID,Order Date,Product Name,Product Category,Quantity Sold,Unit Price,Total Sales,Region
+ORD-1004,2025-01-01,USB-C Fast Charger 65W,Electronics,5,1299.0,6495.0,North
+ORD-1010,2025-01-04,Laptop Backpack Water-Resistant,Fashion & Apparel,5,1799.0,8995.0,West
+ORD-1009,2025-01-07,Running Sneakers Pro,Fashion & Apparel,4,3299.0,13196.0,North
+ORD-1002,2025-01-08,Air Purifier Compact,Home & Kitchen,1,7499.0,7499.0,North
+ORD-1011,2025-01-09,Smart Fitness Watch,Electronics,5,3999.0,19995.0,East
+ORD-1006,2025-01-14,Air Purifier Compact,Home & Kitchen,3,7499.0,22497.0,South
+ORD-1005,2025-01-20,Wireless Bluetooth Headphones,Electronics,5,2499.0,12495.0,East
+ORD-1001,2025-01-21,Mechanical Gaming Keyboard,Electronics,3,3499.0,10497.0,North
+ORD-1003,2025-01-22,USB-C Fast Charger 65W,Electronics,1,1299.0,1299.0,East
+ORD-1008,2025-01-23,Ergonomic Desk Organizer,Stationery & Office,2,649.0,1298.0,South
+ORD-1007,2025-01-26,Wireless Bluetooth Headphones,Electronics,2,2499.0,4998.0,West
+ORD-1014,2025-02-02,Air Purifier Compact,Home & Kitchen,1,7499.0,7499.0,West
+ORD-1012,2025-02-04,Polarized UV Sunglasses,Fashion & Apparel,3,1199.0,,North
+ORD-1017,2025-02-06,Laptop Backpack Water-Resistant,Fashion & Apparel,3,1799.0,5397.0,South
+ORD-1016,2025-02-09,Premium Executive Notebook,Stationery & Office,3,349.0,1047.0,East
+ORD-1020,2025-02-09,Air Purifier Compact,Home & Kitchen,1,7499.0,7499.0,East
+ORD-1019,2025-02-18,Air Purifier Compact,Home & Kitchen,4,7499.0,29996.0,North
+ORD-1018,2025-02-23,USB-C Fast Charger 65W,Electronics,2,1299.0,2598.0,East
+ORD-1013,2025-02-27,Laptop Backpack Water-Resistant,Fashion & Apparel,1,1799.0,1799.0,East
+ORD-1015,2025-02-28,Air Purifier Compact,Home & Kitchen,4,7499.0,29996.0,West
+ORD-1021,2025-03-08,Smart Fitness Watch,Electronics,4,3999.0,15996.0,West
+ORD-1025,2025-03-08,Insulated Vacuum Flask,Home & Kitchen,4,799.0,3196.0,East
+ORD-1022,2025-03-09,USB-C Fast Charger 65W,Electronics,5,1299.0,6495.0,North
+ORD-1030,2025-03-13,Premium Executive Notebook,Stationery & Office,5,349.0,1745.0,South
+ORD-1024,2025-03-13,Premium Executive Notebook,Stationery & Office,2,349.0,698.0,North
+ORD-1027,2025-03-17,LED Desk Lamp Touch Control,Stationery & Office,1,1399.0,1399.0,North
+ORD-1029,2025-03-26,Ergonomic Desk Organizer,Stationery & Office,4,649.0,2596.0,East
+ORD-1028,2025-03-28,Mechanical Gaming Keyboard,Electronics,2,3499.0,6998.0,North
+ORD-1026,2025-03-29,Polarized UV Sunglasses,Fashion & Apparel,2,1199.0,2398.0,South
+ORD-1023,2025-03-29,Running Sneakers Pro,Fashion & Apparel,4,3299.0,13196.0,North
+ORD-1038,2025-04-01,Mechanical Gaming Keyboard,Electronics,3,3499.0,10497.0,West
+ORD-1034,2025-04-01,Insulated Vacuum Flask,Home & Kitchen,2,799.0,1598.0,West
+ORD-1040,2025-04-03,USB-C Fast Charger 65W,Electronics,1,1299.0,1299.0,East
+ORD-1033,2025-04-04,Men's Classic Cotton Polo,Fashion & Apparel,4,899.0,3596.0,South
+ORD-1039,2025-04-08,Smart Fitness Watch,Electronics,5,3999.0,19995.0,North
+ORD-1035,2025-04-17,Mechanical Gaming Keyboard,Electronics,3,3499.0,10497.0,West
+ORD-1037,2025-04-18,Wireless Bluetooth Headphones,Electronics,4,2499.0,9996.0,East
+ORD-1032,2025-04-22,Insulated Vacuum Flask,Home & Kitchen,3,799.0,2397.0,West
+ORD-1041,2025-04-25,Portable SSD 1TB,Electronics,4,6999.0,27996.0,North
+ORD-1036,2025-04-27,Non-Stick Cookware Set,Home & Kitchen,2,2899.0,5798.0,North
+ORD-1031,2025-04-28,Wireless Bluetooth Headphones,Electronics,1,2499.0,2499.0,East
+ORD-1049,2025-05-03,Air Purifier Compact,Home & Kitchen,4,7499.0,29996.0,North
+ORD-1046,2025-05-03,Running Sneakers Pro,Fashion & Apparel,5,3299.0,16495.0,North
+ORD-1050,2025-05-07,Portable SSD 1TB,Electronics,5,6999.0,34995.0,East
+ORD-1047,2025-05-08,Air Purifier Compact,Home & Kitchen,1,7499.0,7499.0,North
+ORD-1048,2025-05-08,USB-C Fast Charger 65W,Electronics,3,1299.0,3897.0,West
+ORD-1043,2025-05-14,Non-Stick Cookware Set,Home & Kitchen,2,2899.0,5798.0,West
+ORD-1045,2025-05-15,Premium Executive Notebook,Stationery & Office,2,349.0,698.0,North
+ORD-1051,2025-05-19,LED Desk Lamp Touch Control,Stationery & Office,4,1399.0,5596.0,North
+ORD-1053,2025-05-22,Ergonomic Desk Organizer,Stationery & Office,4,649.0,2596.0,South
+ORD-1044,2025-05-23,Men's Classic Cotton Polo,Fashion & Apparel,3,899.0,2697.0,South
+ORD-1052,2025-05-26,Ergonomic Desk Organizer,Stationery & Office,1,649.0,649.0,North
+ORD-1042,2025-05-31,Stainless Steel Electric Kettle,Home & Kitchen,5,1599.0,7995.0,North
+ORD-1055,2025-06-02,Polarized UV Sunglasses,Fashion & Apparel,1,1199.0,1199.0,East
+ORD-1059,2025-06-04,Smart Fitness Watch,Electronics,5,3999.0,19995.0,East
+ORD-1057,2025-06-05,Ergonomic Desk Organizer,Stationery & Office,4,649.0,2596.0,North
+ORD-1061,2025-06-06,Ergonomic Desk Organizer,Stationery & Office,2,649.0,1298.0,South
+ORD-1056,2025-06-08,Non-Stick Cookware Set,Home & Kitchen,4,2899.0,11596.0,North
+ORD-1058,2025-06-08,USB-C Fast Charger 65W,Electronics,5,1299.0,,South
+ORD-1063,2025-06-13,Wireless Bluetooth Headphones,Electronics,3,2499.0,7497.0,West
+ORD-1054,2025-06-15,Smart Fitness Watch,Electronics,1,3999.0,3999.0,East
+ORD-1065,2025-06-22,LED Desk Lamp Touch Control,Stationery & Office,3,1399.0,4197.0,North
+ORD-1060,2025-06-27,Wireless Bluetooth Headphones,Electronics,2,2499.0,4998.0,West
+ORD-1062,2025-06-28,Polarized UV Sunglasses,Fashion & Apparel,2,1199.0,2398.0,West
+ORD-1064,2025-06-30,Premium Executive Notebook,Stationery & Office,5,349.0,1745.0,South
+ORD-1075,2025-07-01,Premium Executive Notebook,Stationery & Office,5,349.0,1745.0,East
+ORD-1067,2025-07-02,Running Sneakers Pro,Fashion & Apparel,5,3299.0,16495.0,North
+ORD-1069,2025-07-03,Stainless Steel Electric Kettle,Home & Kitchen,1,1599.0,1599.0,North
+ORD-1076,2025-07-04,USB-C Fast Charger 65W,Electronics,5,1299.0,6495.0,South
+ORD-1074,2025-07-05,Men's Classic Cotton Polo,Fashion & Apparel,1,899.0,899.0,South
+ORD-1066,2025-07-07,Smart Fitness Watch,Electronics,5,3999.0,19995.0,East
+ORD-1071,2025-07-08,Smart Fitness Watch,Electronics,4,3999.0,15996.0,East
+ORD-1068,2025-07-16,Stainless Steel Electric Kettle,Home & Kitchen,5,1599.0,7995.0,North
+ORD-1072,2025-07-22,Running Sneakers Pro,Fashion & Apparel,2,3299.0,6598.0,West
+ORD-1073,2025-07-22,Running Sneakers Pro,Fashion & Apparel,4,3299.0,13196.0,North
+ORD-1070,2025-07-22,Air Purifier Compact,Home & Kitchen,5,7499.0,37495.0,South
+ORD-1080,2025-08-01,Men's Classic Cotton Polo,Fashion & Apparel,1,899.0,899.0,West
+ORD-1086,2025-08-01,Running Sneakers Pro,Fashion & Apparel,3,3299.0,9897.0,West
+ORD-1085,2025-08-03,Ergonomic Desk Organizer,Stationery & Office,1,649.0,649.0,West
+ORD-1087,2025-08-06,Premium Executive Notebook,Stationery & Office,4,349.0,1396.0,East
+ORD-1083,2025-08-07,Running Sneakers Pro,Fashion & Apparel,3,3299.0,9897.0,North
+ORD-1077,2025-08-09,Portable SSD 1TB,Electronics,1,6999.0,6999.0,West
+ORD-1079,2025-08-15,Men's Classic Cotton Polo,Fashion & Apparel,5,899.0,4495.0,East
+ORD-1084,2025-08-17,LED Desk Lamp Touch Control,Stationery & Office,1,1399.0,1399.0,North
+ORD-1088,2025-08-18,Wireless Bluetooth Headphones,Electronics,2,2499.0,4998.0,North
+ORD-1082,2025-08-24,Portable SSD 1TB,Electronics,5,6999.0,34995.0,North
+ORD-1078,2025-08-29,Air Purifier Compact,Home & Kitchen,2,7499.0,14998.0,South
+ORD-1081,2025-08-31,Portable SSD 1TB,Electronics,1,6999.0,6999.0,North
+ORD-1100,2025-09-07,Premium Executive Notebook,Stationery & Office,2,349.0,698.0,South
+ORD-1101,2025-09-08,Wireless Bluetooth Headphones,Electronics,4,2499.0,9996.0,East
+ORD-1098,2025-09-09,Stainless Steel Electric Kettle,Home & Kitchen,1,1599.0,1599.0,West
+ORD-1091,2025-09-10,Laptop Backpack Water-Resistant,Fashion & Apparel,1,1799.0,1799.0,West
+ORD-1099,2025-09-13,Smart Fitness Watch,Electronics,2,3999.0,7998.0,West
+ORD-1089,2025-09-18,Smart Fitness Watch,Electronics,5,3999.0,19995.0,West
+ORD-1090,2025-09-18,Portable SSD 1TB,Electronics,1,6999.0,6999.0,South
+ORD-1093,2025-09-22,Mechanical Gaming Keyboard,Electronics,5,3499.0,17495.0,South
+ORD-1097,2025-09-26,Ergonomic Desk Organizer,Stationery & Office,2,649.0,1298.0,West
+ORD-1092,2025-09-29,Laptop Backpack Water-Resistant,Fashion & Apparel,2,1799.0,3598.0,North
+ORD-1094,2025-09-29,Ergonomic Desk Organizer,Stationery & Office,2,649.0,1298.0,West
+ORD-1096,2025-09-29,Ergonomic Desk Organizer,Stationery & Office,3,649.0,1947.0,North
+ORD-1095,2025-09-30,Air Purifier Compact,Home & Kitchen,2,7499.0,14998.0,West
+ORD-1108,2025-10-01,Non-Stick Cookware Set,Home & Kitchen,2,2899.0,5798.0,South
+ORD-1105,2025-10-06,Insulated Vacuum Flask,Home & Kitchen,7,799.0,5593.0,North
+ORD-1112,2025-10-07,Ergonomic Desk Organizer,Stationery & Office,7,649.0,4543.0,East
+ORD-1102,2025-10-11,Insulated Vacuum Flask,Home & Kitchen,5,799.0,,West
+ORD-1111,2025-10-11,Polarized UV Sunglasses,Fashion & Apparel,3,1199.0,3597.0,East
+ORD-1103,2025-10-12,Polarized UV Sunglasses,Fashion & Apparel,6,1199.0,7194.0,East
+ORD-1106,2025-10-12,Running Sneakers Pro,Fashion & Apparel,2,3299.0,6598.0,South
+ORD-1107,2025-10-13,Non-Stick Cookware Set,Home & Kitchen,7,2899.0,20293.0,North
+ORD-1114,2025-10-13,Wireless Bluetooth Headphones,Electronics,4,2499.0,9996.0,South
+ORD-1115,2025-10-14,Running Sneakers Pro,Fashion & Apparel,8,3299.0,26392.0,South
+ORD-1116,2025-10-22,Non-Stick Cookware Set,Home & Kitchen,3,2899.0,8697.0,South
+ORD-1113,2025-10-22,Stainless Steel Electric Kettle,Home & Kitchen,5,1599.0,7995.0,East
+ORD-1110,2025-10-24,Men's Classic Cotton Polo,Fashion & Apparel,7,899.0,6293.0,South
+ORD-1109,2025-10-31,Running Sneakers Pro,Fashion & Apparel,2,3299.0,6598.0,East
+ORD-1104,2025-10-31,Wireless Bluetooth Headphones,Electronics,5,2499.0,12495.0,North
+ORD-1125,2025-11-02,Air Purifier Compact,Home & Kitchen,2,7499.0,14998.0,West
+ORD-1118,2025-11-03,Air Purifier Compact,Home & Kitchen,4,7499.0,29996.0,East
+ORD-1133,2025-11-05,Portable SSD 1TB,Electronics,3,6999.0,20997.0,North
+ORD-1123,2025-11-05,Wireless Bluetooth Headphones,Electronics,2,2499.0,4998.0,West
+ORD-1120,2025-11-08,LED Desk Lamp Touch Control,Stationery & Office,2,1399.0,2798.0,East
+ORD-1132,2025-11-09,Running Sneakers Pro,Fashion & Apparel,2,3299.0,6598.0,South
+ORD-1131,2025-11-15,USB-C Fast Charger 65W,Electronics,4,1299.0,5196.0,East
+ORD-1129,2025-11-15,Insulated Vacuum Flask,Home & Kitchen,5,799.0,3995.0,West
+ORD-1126,2025-11-15,Portable SSD 1TB,Electronics,6,6999.0,41994.0,West
+ORD-1121,2025-11-15,Ergonomic Desk Organizer,Stationery & Office,4,649.0,2596.0,West
+ORD-1117,2025-11-22,USB-C Fast Charger 65W,Electronics,6,1299.0,7794.0,South
+ORD-1122,2025-11-23,Polarized UV Sunglasses,Fashion & Apparel,4,1199.0,4796.0,South
+ORD-1127,2025-11-25,Premium Executive Notebook,Stationery & Office,7,349.0,2443.0,East
+ORD-1130,2025-11-25,LED Desk Lamp Touch Control,Stationery & Office,5,1399.0,6995.0,East
+ORD-1124,2025-11-25,Ergonomic Desk Organizer,Stationery & Office,8,649.0,5192.0,North
+ORD-1119,2025-11-26,Non-Stick Cookware Set,Home & Kitchen,1,2899.0,2899.0,North
+ORD-1128,2025-11-27,Premium Executive Notebook,Stationery & Office,8,349.0,2792.0,West
+ORD-1144,2025-12-03,Ergonomic Desk Organizer,Stationery & Office,8,649.0,5192.0,North
+ORD-1145,2025-12-06,Smart Fitness Watch,Electronics,6,3999.0,23994.0,North
+ORD-1146,2025-12-07,Premium Executive Notebook,Stationery & Office,7,349.0,2443.0,South
+ORD-1147,2025-12-09,Ergonomic Desk Organizer,Stationery & Office,2,649.0,1298.0,North
+ORD-1138,2025-12-10,Polarized UV Sunglasses,Fashion & Apparel,7,1199.0,8393.0,West
+ORD-1135,2025-12-11,Premium Executive Notebook,Stationery & Office,4,349.0,1396.0,South
+ORD-1140,2025-12-14,LED Desk Lamp Touch Control,Stationery & Office,6,1399.0,8394.0,North
+ORD-1148,2025-12-16,Wireless Bluetooth Headphones,Electronics,1,2499.0,2499.0,East
+ORD-1139,2025-12-18,Air Purifier Compact,Home & Kitchen,5,7499.0,37495.0,South
+ORD-1141,2025-12-22,Polarized UV Sunglasses,Fashion & Apparel,8,1199.0,9592.0,East
+ORD-1134,2025-12-23,Non-Stick Cookware Set,Home & Kitchen,7,2899.0,20293.0,North
+ORD-1150,2025-12-25,Smart Fitness Watch,Electronics,4,3999.0,15996.0,West
+ORD-1136,2025-12-27,Ergonomic Desk Organizer,Stationery & Office,1,649.0,649.0,South
+ORD-1137,2025-12-28,Polarized UV Sunglasses,Fashion & Apparel,6,1199.0,7194.0,South
+ORD-1142,2025-12-30,Portable SSD 1TB,Electronics,1,6999.0,6999.0,West
+ORD-1143,2025-12-30,Polarized UV Sunglasses,Fashion & Apparel,1,1199.0,1199.0,East
+ORD-1149,2025-12-31,Laptop Backpack Water-Resistant,Fashion & Apparel,2,1799.0,3598.0,North
+ORD-1006,2025-01-14,Air Purifier Compact,Home & Kitchen,3,7499.0,22497.0,South
+ORD-1046,2025-05-03,Running Sneakers Pro,Fashion & Apparel,5,3299.0,16495.0,North
+ORD-1100,2025-09-07,Premium Executive Notebook,Stationery & Office,2,349.0,698.0,South
